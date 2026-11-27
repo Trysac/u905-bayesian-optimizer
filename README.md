@@ -4,8 +4,10 @@ Bayesian optimisation of expensive black-box functions with a hand-written Gauss
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-uv add bayesian-optimizer
+uv add "git+https://github.com/Trysac/u905-bayesian-optimizer"
 ```
 
 ## Usage
