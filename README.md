@@ -37,7 +37,7 @@ print(f"Best: {res.fun:.6f} at {res.x}")
 
 Limits: 1-20 dimensions, 1 <= n_initial <= n_calls <= 500.
 
-## Why not <best-known alternative>
+## Why not an existing alternative?
 
 Existing Bayesian optimisation packages (like scikit-optimize or Optuna) pull in large scientific stacks and are difficult to audit. This library provides a single small dependency, readable GP implementation, and fully deterministic runs useful for teaching and auditing.
 
